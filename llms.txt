@@ -9,12 +9,13 @@
 
 ## Skills
 
-- App development: Swift, SwiftUI, UIKit, Combine, Objective-C
+- iOS development: Swift, SwiftUI, UIKit, Combine, Objective-C, iOS design
+- Cross-platform: .NET MAUI, C#, iOS and Android
 - Apple platforms: HealthKit, WidgetKit, Live Activities, Apple Watch, StoreKit 2, Core Haptics, AVFoundation
 - Data and sync: SwiftData, Core Data, CloudKit, GraphQL, REST and OpenAPI
 - Graphics: Metal shaders, Swift Charts, SwiftUI animation
-- Back end: TypeScript, Cloudflare Workers, Node.js, SQL
-- Quality and delivery: Swift Testing, Xcode Cloud, GitHub Actions, Sentry, App Store releases
+- Web and back end: TypeScript, JavaScript, Angular, Node.js, Cloudflare Workers, SQL
+- Testing and release: Swift Testing, Cypress, Test planning, Xcode Cloud, GitHub Actions, Sentry, App Store releases
 
 ## Services
 
