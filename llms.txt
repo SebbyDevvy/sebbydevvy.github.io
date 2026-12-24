@@ -1,17 +1,26 @@
 # Sebastian Banks
 
-> Freelance iOS developer. Builds native apps for iPhone, iPad and Mac with Swift and SwiftUI. Open to freelance projects.
+> Sebastian Banks is a freelance iOS developer who builds native Swift and SwiftUI apps for iPhone, iPad, Mac and Apple Watch, and the services behind them. Available for freelance work.
 
 ## Work
 
-- [Dibs](https://github.com/SebbyDevvy/Dibs): open-source native app for GitHub Projects on iPhone, iPad and Mac. Swift, SwiftUI, GraphQL.
-- [myMeditation](https://apps.apple.com/us/app/mymeditation-mindfulness-app/id1601051456): meditation app on the App Store. Swift, SwiftUI, Combine, Core Data, HealthKit, Core Haptics.
+- [myMeditation](https://apps.apple.com/us/app/mymeditation-mindfulness-app/id1601051456): meditation app for iPhone, on the App Store since 2022, with a full rebuild on the way. [Website](https://mymeditation.app/).
+- [Dibs](https://github.com/SebbyDevvy/Dibs): open-source native client for GitHub Projects on iPhone, iPad and Mac.
+
+## Skills
+
+- App development: Swift, SwiftUI, UIKit, Combine, Objective-C
+- Apple platforms: HealthKit, WidgetKit, Live Activities, Apple Watch, StoreKit 2, Core Haptics, AVFoundation
+- Data and sync: SwiftData, Core Data, CloudKit, GraphQL, REST and OpenAPI
+- Graphics: Metal shaders, Swift Charts, SwiftUI animation
+- Back end: TypeScript, Cloudflare Workers, Node.js, SQL
+- Quality and delivery: Swift Testing, Xcode Cloud, GitHub Actions, Sentry, App Store releases
 
 ## Services
 
-- New native apps, through to App Store release
-- Features and fixes for existing apps, including moving UIKit screens to SwiftUI
-- Connecting apps to APIs, HealthKit, iCloud and notifications
+- Build a new app: I take an idea or a finished design through to a native app on the App Store.
+- Improve an existing app: I add features, fix bugs and move older UIKit screens to SwiftUI.
+- Connect it to everything else: I link apps to APIs, Apple Health, iCloud, widgets and Apple Watch, and can build the back end too.
 
 ## Contact
 
