@@ -6,6 +6,7 @@
 
 - [myMeditation](https://apps.apple.com/us/app/mymeditation-mindfulness-app/id1601051456): meditation app for iPhone, on the App Store since 2022, with a full rebuild on the way. [Website](https://mymeditation.app/).
 - [Dibs](https://github.com/SebbyDevvy/Dibs): open-source native client for GitHub Projects on iPhone, iPad and Mac.
+- [AccessibilityChecks](https://github.com/SebbyDevvy/AccessibilityChecks): open-source Swift package that finds common accessibility mistakes in SwiftUI code.
 
 ## Skills
 

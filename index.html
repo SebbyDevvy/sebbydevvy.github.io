@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://sebbydevvy.github.io/#me", "name": "Sebastian Banks", "jobTitle": "Freelance iOS Developer", "url": "https://sebbydevvy.github.io/", "image": "https://sebbydevvy.github.io/images/share.png", "email": "mailto:sebastian@thebanksfamily.net", "sameAs": ["https://github.com/SebbyDevvy", "https://www.linkedin.com/in/sebastianbanks/"], "knowsAbout": ["Swift", "SwiftUI", "UIKit", "Combine", "Objective-C", "iOS design", ".NET MAUI", "C#", "iOS and Android", "HealthKit", "WidgetKit", "Live Activities", "Apple Watch", "StoreKit 2", "Core Haptics", "AVFoundation", "SwiftData", "Core Data", "CloudKit", "GraphQL", "REST and OpenAPI", "Metal shaders", "Swift Charts", "SwiftUI animation", "TypeScript", "JavaScript", "Angular", "Node.js", "Cloudflare Workers", "SQL", "Swift Testing", "Cypress", "Test planning", "Xcode Cloud", "GitHub Actions", "Sentry", "App Store releases"]}, {"@type": "SoftwareApplication", "name": "myMeditation", "operatingSystem": "iOS", "applicationCategory": "HealthApplication", "url": "https://apps.apple.com/us/app/mymeditation-mindfulness-app/id1601051456", "author": {"@id": "https://sebbydevvy.github.io/#me"}}, {"@type": "SoftwareApplication", "name": "Dibs", "operatingSystem": "iOS 26, iPadOS 26, macOS 26", "applicationCategory": "DeveloperApplication", "url": "https://github.com/SebbyDevvy/Dibs", "author": {"@id": "https://sebbydevvy.github.io/#me"}, "license": "https://opensource.org/license/mit"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://sebbydevvy.github.io/#me", "name": "Sebastian Banks", "jobTitle": "Freelance iOS Developer", "url": "https://sebbydevvy.github.io/", "image": "https://sebbydevvy.github.io/images/share.png", "email": "mailto:sebastian@thebanksfamily.net", "sameAs": ["https://github.com/SebbyDevvy", "https://www.linkedin.com/in/sebastianbanks/"], "knowsAbout": ["Swift", "SwiftUI", "UIKit", "Combine", "Objective-C", "iOS design", ".NET MAUI", "C#", "iOS and Android", "HealthKit", "WidgetKit", "Live Activities", "Apple Watch", "StoreKit 2", "Core Haptics", "AVFoundation", "SwiftData", "Core Data", "CloudKit", "GraphQL", "REST and OpenAPI", "Metal shaders", "Swift Charts", "SwiftUI animation", "TypeScript", "JavaScript", "Angular", "Node.js", "Cloudflare Workers", "SQL", "Swift Testing", "Cypress", "Test planning", "Xcode Cloud", "GitHub Actions", "Sentry", "App Store releases"]}, {"@type": "SoftwareApplication", "name": "myMeditation", "operatingSystem": "iOS", "applicationCategory": "HealthApplication", "url": "https://apps.apple.com/us/app/mymeditation-mindfulness-app/id1601051456", "author": {"@id": "https://sebbydevvy.github.io/#me"}}, {"@type": "SoftwareApplication", "name": "Dibs", "operatingSystem": "iOS 26, iPadOS 26, macOS 26", "applicationCategory": "DeveloperApplication", "url": "https://github.com/SebbyDevvy/Dibs", "author": {"@id": "https://sebbydevvy.github.io/#me"}, "license": "https://opensource.org/license/mit"}, {"@type": "SoftwareSourceCode", "name": "AccessibilityChecks", "programmingLanguage": "Swift", "codeRepository": "https://github.com/SebbyDevvy/AccessibilityChecks", "author": {"@id": "https://sebbydevvy.github.io/#me"}, "license": "https://opensource.org/license/mit"}]}</script>
 </head>
 <body>
 <a class="skip" href="#work">Skip to my work</a>
@@ -84,6 +84,33 @@
     <img class="phone" src="images/dibs-board.webp" width="900" height="1840" loading=lazy alt="Dibs on iPhone in dark mode, showing a board with a Backlog column of task cards">
     <img class="phone" src="images/dibs-roadmap.webp" width="900" height="1840" loading=lazy alt="Dibs on iPhone in dark mode, showing a roadmap with tasks laid out by sprint">
   </div>
+</div></section>
+
+<section class="band project split"><div class="wrap">
+  <div>
+    <div class="logo"><svg viewBox="0 0 64 64" width="64" height="64" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="#17302f" d="M0 0h64v64H0z"/><path stroke="#66d4cf" d="M16 24v-8h8M40 16h8v8M48 40v8h-8M24 48h-8v-8"/><path stroke="#f3f6f6" d="m24 33 6 6 11-13"/></svg></div>
+    <h2>AccessibilityChecks</h2>
+    <p class="sum">A small Swift package that finds common accessibility mistakes in SwiftUI code before they ship. It started as a check I wrote for myMeditation, and it’s now open source.</p>
+    <dl class="points">
+      <div><dt>Checks the basics</dt><dd>It catches text that won’t resize, buttons that are too small to tap, animation that ignores Reduce Motion and colors that are hard to read.</dd></div>
+      <div><dt>Fits into your tests</dt><dd>It runs in a Swift test suite or from the command line, without launching the app.</dd></div>
+      <div><dt>Easy to trust</dt><dd>It has no dependencies, and it’s small enough to read in one sitting.</dd></div>
+    </dl>
+    <p class="stack">Swift, Swift Package Manager, Swift Testing, GitHub Actions</p>
+    <div class="actions"><a class="button" href="https://github.com/SebbyDevvy/AccessibilityChecks">View the code</a></div>
+  </div>
+  <figure class="code">
+    <pre><code><span>Button {
+</span><span>    player.skip()
+</span><span>} label: {
+</span><span>    Image(systemName: "forward.end")
+</span><span class="bad">        .frame(width: 30, height: 30)
+</span><span>        .contentShape(.rect)
+</span><span>}
+</span><span>.accessibilityLabel("Skip")
+</span></code></pre>
+    <figcaption><b>PlayerView.swift:5</b>Touch target is too small (width 30, height 30); make it at least 44×44pt</figcaption>
+  </figure>
 </div></section>
 
 <section class="band" id="skills"><div class="wrap">

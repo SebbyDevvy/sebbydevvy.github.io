@@ -48,6 +48,14 @@ a { color: inherit; }
 .phone { flex: 0 1 290px; width: 0; height: auto; filter: drop-shadow(0 28px 36px #0009); }
 .phone + .phone { margin-top: clamp(28px, 4vw, 56px); }
 
+.code { margin: 0; background: var(--raised); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.code pre { margin: 0; padding: 24px 0; overflow-x: auto; font: 14px/1.75 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+.code code { display: block; width: max-content; min-width: 100%; font: inherit; }
+.code span { display: block; padding: 0 24px; }
+.code .bad { background: #66d4cf24; box-shadow: inset 3px 0 var(--accent); }
+.code figcaption { padding: 18px 24px 20px; border-top: 1px solid var(--line); font-size: 15px; color: var(--soft); }
+.code b { display: block; font-weight: 600; color: var(--accent); }
+
 .logo { width: 64px; height: 64px; border-radius: 15px; overflow: hidden; margin-bottom: 24px; }
 .points { margin-top: 40px; }
 .points dd { margin-top: 6px; }
@@ -77,6 +85,8 @@ footer a:hover { color: var(--ink); }
 @media (max-width: 600px) {
   .nav a:not(.name, .hire) { display: none; }
   .actions .button { flex: 1 1 100%; }
+  .code pre { font-size: 12px; }
+  .code span, .code figcaption { padding-inline: 16px; }
   .offers, .skills > div { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
