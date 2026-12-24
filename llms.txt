@@ -1,0 +1,20 @@
+# Sebastian Banks
+
+> Freelance iOS developer. Builds native apps for iPhone, iPad and Mac with Swift and SwiftUI. Open to freelance projects.
+
+## Work
+
+- [Dibs](https://github.com/SebbyDevvy/Dibs): open-source native app for GitHub Projects on iPhone, iPad and Mac. Swift, SwiftUI, GraphQL.
+- [myMeditation](https://apps.apple.com/us/app/mymeditation-mindfulness-app/id1601051456): meditation app on the App Store. Swift, SwiftUI, Combine, Core Data, HealthKit, Core Haptics.
+
+## Services
+
+- New native apps, through to App Store release
+- Features and fixes for existing apps, including moving UIKit screens to SwiftUI
+- Connecting apps to APIs, HealthKit, iCloud and notifications
+
+## Contact
+
+- [Email](mailto:sebastian@thebanksfamily.net)
+- [LinkedIn](https://www.linkedin.com/in/sebastianbanks/)
+- [GitHub](https://github.com/SebbyDevvy)
